@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/192815/kaz/27.12.2023
   rus: https://zan.gov.kz/client/#!/doc/192815/rus/27.12.2023
+repealed_on: 2024-04-08
+repealed_by:
+  code: '195372'
+  key: G24KMA0003B
+  requisite: Решение акима города Каркаралинск Каркаралинского района Карагандинской области от 5 апреля 2024 года № 3
+  title:
+    rus: О снятии ограничительных мероприятий
+    kaz: Шектеу іс-шараларын алып тастау туралы
+  link: https://zan.gov.kz/client/#!/doc/195372/rus
