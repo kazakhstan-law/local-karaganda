@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/195093/kaz/01.04.2024
   rus: https://zan.gov.kz/client/#!/doc/195093/rus/01.04.2024
+repealed_on: 2024-12-06
+repealed_by:
+  code: '203552'
+  key: G24KC00007B
+  requisite: Решение акима города Темиртау Карагандинской области от 29 ноября 2024 года № 7
+  title:
+    rus: О признании утратившим силу решения акима города Темиртау
+    kaz: Теміртау қаласы әкімінің шешімінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/203552/rus
