@@ -52,17 +52,24 @@ versions:
   cause:
     code: '230861'
     key: G26KG00330M
+- date: 2026-12-15
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233572'
+    key: G26KG00016M
 version_date:
-  kaz: 2026-09-28
-  rus: 2026-09-28
+  kaz: 2026-12-15
+  rus: 2026-12-15
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/219439/kaz/28.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/219439/rus/28.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/219439/kaz/15.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/219439/rus/15.12.2026
 caused_by:
-  code: '230861'
-  key: G26KG00330M
-  requisite: Решение Саранского городского маслихата Карагандинской области от 28 сентября 2026 года № 330
+  code: '233572'
+  key: G26KG00016M
+  requisite: Решение Саранского городского маслихата Карагандинской области от 15 декабря 2026 года № 16
   title:
     rus: О внесении изменений в решение Саранского городского маслихата от 18 декабря 2025 года № 257 «О городском бюджете на 2026-2028 годы»
     kaz: «2026-2028 жылдарға арналған қалалық бюджет туралы» Саран қалалық мәслихатының 2025 жылғы 18 желтоқсандағы № 257 шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/230861/rus
+  link: https://zan.gov.kz/client/#!/doc/233572/rus
