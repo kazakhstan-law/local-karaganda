@@ -1,0 +1,25 @@
+key: G26KA00022M
+akn: /akn/kz/act/2026-12-18/G26KA00022M
+act_code: '234291'
+requisite: Решение Карагандинского городского маслихата от 18 декабря 2026 года № 22
+title:
+  rus: Об утверждении Регламента Карагандинского городского маслихата
+  kaz: Қарағанды қалалық мәслихатының регламентін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕГЛ
+- РЕШ
+approved_on: 2026-12-18
+approved_by:
+- '160002000002'
+versions:
+- date: 2026-12-18
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-18
+  rus: 2026-12-18
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234291/kaz/18.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234291/rus/18.12.2026
