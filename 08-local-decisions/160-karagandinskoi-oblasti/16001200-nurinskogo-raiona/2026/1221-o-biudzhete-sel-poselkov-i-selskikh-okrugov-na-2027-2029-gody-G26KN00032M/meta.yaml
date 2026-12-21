@@ -1,0 +1,25 @@
+key: G26KN00032M
+akn: /akn/kz/act/2026-12-21/G26KN00032M
+act_code: '234045'
+requisite: Решение Нуринского районного маслихата Карагандинской области от 21 декабря 2026 года № 32
+title:
+  rus: О бюджете сел, поселков и сельских округов на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған ауылдар, кенттер және ауылдық округтердің бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-21
+in_force_from: 2027-01-01
+approved_by:
+- '160012000002'
+versions:
+- date: 2026-12-21
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-21
+  rus: 2026-12-21
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234045/kaz/21.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234045/rus/21.12.2026
