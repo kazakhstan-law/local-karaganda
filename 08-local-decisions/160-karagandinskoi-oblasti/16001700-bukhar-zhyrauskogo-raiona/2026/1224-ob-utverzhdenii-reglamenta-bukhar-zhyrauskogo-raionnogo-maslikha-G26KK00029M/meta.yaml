@@ -1,0 +1,26 @@
+key: G26KK00029M
+akn: /akn/kz/act/2026-12-24/G26KK00029M
+act_code: '234837'
+requisite: Решение Бухар-Жырауского районного маслихата Карагандинской области от 24 декабря 2026 года № 29
+title:
+  rus: Об утверждении Регламента Бухар-Жырауского районного маслихата
+  kaz: Бұқар жырау аудандық мәслихатының Регламентін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕГЛ
+- РЕШ
+approved_on: 2026-12-24
+in_force_from: 2026-12-24
+approved_by:
+- '160017000002'
+versions:
+- date: 2026-12-24
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-24
+  rus: 2026-12-24
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234837/kaz/24.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234837/rus/24.12.2026
